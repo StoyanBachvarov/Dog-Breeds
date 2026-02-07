@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Breeds Hub - Explore Amazing Dogs</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="dogs.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-paw"></i> Dog Breeds Hub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#featured">Featured</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#all-breeds">All Breeds</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header-section">
+        <div class="header-overlay"></div>
+        <div class="header-content">
+            <h1 class="header-title">Dog Breeds Hub</h1>
+            <p class="header-subtitle">Discover the world's most amazing dog breeds</p>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">Welcome to Dog Breeds Hub</h2>
+                    <p class="lead">Explore a diverse collection of dog breeds from around the world. Learn about their characteristics, temperament, and unique traits that make each breed special.</p>
+                    <a href="#featured" class="btn btn-primary btn-lg">
+                        <i class="fas fa-arrow-down me-2"></i> Explore Now
+                    </a>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="hero-image text-center">
+                        <i class="fas fa-dog"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Breeds Carousel Section -->
+    <section id="featured" class="featured-section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">
+                <i class="fas fa-star me-2 text-warning"></i>Featured Breeds
+            </h2>
+            <div id="breedsCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- Carousel items will be populated by JavaScript -->
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#breedsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#breedsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Breeds Section -->
+    <section id="all-breeds" class="breeds-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">
+                <i class="fas fa-th me-2 text-primary"></i>All Breeds
+            </h2>
+            <div id="breedsContainer" class="row g-4">
+                <!-- Breed cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">
+                <i class="fas fa-question-circle me-2 text-success"></i>Frequently Asked Questions
+            </h2>
+            <div class="row">
+                <div class="col-lg-8 offset-lg-2">
+                    <div class="accordion accordion-flush" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    <i class="fas fa-question me-3 text-primary"></i> What factors should I consider when choosing a dog breed?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Consider your lifestyle, living space, activity level, and family situation. Different breeds have different exercise needs, temperament, and grooming requirements. It's important to match the breed's characteristics with your personal circumstances.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    <i class="fas fa-question me-3 text-primary"></i> How much exercise do dogs typically need?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Exercise requirements vary by breed. High-energy breeds may need 1-2 hours of exercise daily, while low-energy breeds might be satisfied with short walks. Regular physical activity is crucial for maintaining good health and preventing behavioral issues.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    <i class="fas fa-question me-3 text-primary"></i> What is the average lifespan of dogs?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Most dogs live between 10-13 years on average, though this varies by breed. Smaller breeds tend to live longer than larger breeds. Proper nutrition, exercise, and veterinary care can extend a dog's lifespan significantly.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    <i class="fas fa-question me-3 text-primary"></i> Are purebred or mixed breeds better?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Both have advantages. Purebreds have predictable characteristics and known health concerns, while mixed breeds often have fewer genetic issues and unique personalities. The best choice depends on your preferences and lifestyle.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    <i class="fas fa-question me-3 text-primary"></i> How do I train a new dog?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Start with basic commands using positive reinforcement and consistency. Socialization is crucial during puppyhood. Consider professional training classes for both you and your dog. Patience and repetition are key to successful training.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">
+                <i class="fas fa-envelope me-2 text-info"></i>Get In Touch
+            </h2>
+            <div class="row">
+                <div class="col-lg-8 offset-lg-2">
+                    <div class="contact-card">
+                        <form id="contactForm" class="contact-form">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Your Name</label>
+                                    <input type="text" class="form-control form-input" id="name" name="name" placeholder="John Doe" required>
+                        <li><a href="#contact" class="text-decoration-none text-light footer-link">Contact</a></li>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control form-input" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control form-input" id="subject" name="subject" placeholder="How can we help?" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control form-input" id="message" name="message" rows="5" placeholder="Tell us your thoughts or questions..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit w-100">
+                                <i class="fas fa-paper-plane me-2"></i>Send Message
+                            </button>
+                        </form>
+                        <div id="formMessage" class="alert mt-3" style="display: none;"></div>
+                    </div>
+
+                    <div class="row contact-info mt-5">
+                        <div class="col-md-4 text-center mb-4">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h5>Address</h5>
+                            <p>123 Dog Lane<br>Pet City, PC 12345</p>
+                        </div>
+                        <div class="col-md-4 text-center mb-4">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h5>Phone</h5>
+                            <p><a href="tel:+1234567890" class="text-decoration-none">+1 (234) 567-8900</a></p>
+                        </div>
+                        <div class="col-md-4 text-center mb-4">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h5>Email</h5>
+                            <p><a href="mailto:info@dogbreedshub.com" class="text-decoration-none">info@dogbreedshub.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section bg-dark text-white py-5 mt-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="mb-3"><i class="fas fa-paw text-warning"></i> Dog Breeds Hub</h5>
+                    <p>Your ultimate resource for dog breed information and education.</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#featured" class="text-decoration-none text-light footer-link">Featured Breeds</a></li>
+                        <li><a href="#all-breeds" class="text-decoration-none text-light footer-link">All Breeds</a></li>
+                        <li><a href="#faq" class="text-decoration-none text-light footer-link">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3 footer-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-light me-3 footer-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light me-3 footer-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light footer-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Dog Breeds Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="dogs.js"></script>
+</body>
+</html>
